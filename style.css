@@ -248,6 +248,61 @@ body > nav {
     font-size: 0.95rem;
 }
 
+.jomo-cta {
+    display: inline-block;
+    margin-top: 20px;
+    font-family: 'Fredoka', sans-serif;
+    font-size: 1.05rem;
+    color: var(--brown-deep);
+    background: var(--orange);
+    text-decoration: none;
+    padding: 12px 32px;
+    border-radius: 8px;
+    transition: background 0.2s;
+}
+
+.jomo-cta:hover {
+    background: var(--orange-light);
+}
+
+/* ---- CAPABILITIES ---- */
+
+.capabilities {
+    margin-bottom: 48px;
+}
+
+.capabilities-heading {
+    font-size: 1.3rem;
+    margin-bottom: 20px;
+    color: var(--orange-light);
+}
+
+.capabilities-list {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 12px 32px;
+}
+
+.capabilities-list li {
+    position: relative;
+    padding-left: 28px;
+    color: var(--cream-dim);
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+.capabilities-list li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0.55em;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--orange);
+}
+
 /* ---- ABOUT ---- */
 
 .about {

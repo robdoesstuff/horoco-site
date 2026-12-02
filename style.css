@@ -775,6 +775,18 @@ p {
   text-underline-offset: 3px;
 }
 
+/* ---- VOICE WIDGET ---- */
+
+voice-widget {
+  --voice-accent: #1F6FD1;
+  --voice-accent-text: #FFFFFF;
+}
+
+/* Room for the fixed widget button so it does not cover the footer links. */
+body:has(voice-widget) .site-footer {
+  padding-bottom: calc(88px + env(safe-area-inset-bottom));
+}
+
 /* ---- FOOTER ---- */
 
 .site-footer {

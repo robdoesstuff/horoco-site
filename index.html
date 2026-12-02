@@ -3,115 +3,270 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>horoco — Software for Growing Businesses</title>
-    <meta name="description" content="horoco LLC builds intelligent software for small and local businesses. Our flagship product jomo is a small business booster that helps you get discovered, get remembered, and get ahead.">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <title>horoco: phones answered for local businesses</title>
+    <meta name="description" content="HoRoCo designs, sets up, and runs customer-facing technology, starting with an AI voice agent for your phones. Turnkey plans from $99 a month.">
     <link rel="stylesheet" href="style.css">
-    <link rel="icon" type="image/png" href="logo.png">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <script src="nav.js" defer></script>
+    <noscript>
+        <style>
+            .nav-toggle { display: none; }
+            .nav-links { display: flex; flex-direction: column; flex-basis: 100%; padding-bottom: 12px; }
+        </style>
+    </noscript>
 </head>
 <body>
 
     <a href="#main" class="skip-link">Skip to main content</a>
 
-    <nav aria-label="Primary">
-        <div class="nav-inner">
+    <header class="site-header">
+        <div class="container nav-inner">
             <a href="/" class="nav-logo" aria-label="horoco home">
-                <img src="logo.png" alt="" class="logo-img">
-                <span class="logo-text">horoco</span>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="36" height="36" aria-hidden="true">
+                    <rect width="64" height="64" rx="16" fill="#0B1F3A"/>
+                    <rect x="20" y="28" width="24" height="8" fill="#BFE3F7"/>
+                    <rect x="15" y="14" width="9" height="36" rx="4.5" fill="#FFFFFF"/>
+                    <rect x="40" y="14" width="9" height="36" rx="4.5" fill="#FFFFFF"/>
+                </svg>
+                horoco
             </a>
-            <div class="nav-links">
-                <a href="#jomo">jomo</a>
+            <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-nav">
+                <span class="label-open">Menu</span>
+                <span class="label-close">Close</span>
+            </button>
+            <nav id="site-nav" class="nav-links" aria-label="Primary">
+                <a href="#services">Services</a>
+                <a href="#how">How we work</a>
+                <a href="#trust">Trust</a>
                 <a href="#about">About</a>
-                <a href="#contact">Contact</a>
-            </div>
+                <a class="btn btn-blue" href="mailto:info@horoco.co?subject=Demo%20request">Book a demo</a>
+            </nav>
         </div>
-    </nav>
+    </header>
 
     <main id="main">
-        <h1 class="sr-only">horoco — Software for Growing Businesses</h1>
-        <section id="jomo" class="product first-section" aria-labelledby="jomo-heading">
+        <section class="hero" aria-labelledby="hero-heading">
             <div class="container">
-                <div class="section-label">Our Product</div>
-                <h2 id="jomo-heading">jomo</h2>
-                <p class="product-tagline">A small business booster — get discovered, get remembered, get ahead.</p>
+                <p class="kicker">Integrated technology for modern businesses</p>
+                <h1 id="hero-heading">Modernize your customer experience. Lower what it costs to run.</h1>
+                <p class="hero-lead">We design, set up and run customer-facing technology for your business, starting with an AI voice agent for your phones. It isn't a tool you configure. It's a service we build around your business and stand behind.</p>
+                <a class="btn btn-ice" href="mailto:info@horoco.co?subject=Demo%20request">Book a demo</a>
+            </div>
+        </section>
 
-                <div class="features">
-                    <div class="feature">
-                        <div class="feature-icon" aria-hidden="true">&#x1F50D;</div>
-                        <h3>Get Discovered</h3>
-                        <p>Set up and monitor how people find you on Google and Apple Maps, track reviews and customer feedback, and earn more reviews across both.</p>
-                    </div>
-                    <div class="feature">
-                        <div class="feature-icon" aria-hidden="true">&#x1F49B;</div>
-                        <h3>Get Remembered</h3>
-                        <p>Send personalized thank-you emails after every purchase — with an optional gift for their return — and gentle reminders that keep past customers coming back.</p>
-                    </div>
-                    <div class="feature">
-                        <div class="feature-icon" aria-hidden="true">&#x1F680;</div>
-                        <h3>Get Ahead</h3>
-                        <p>Gather email and SMS consent from active customers and intelligently message them with instant offers on the days you want them back.</p>
-                    </div>
+        <section class="outcomes" aria-label="What changes when the phones are covered">
+            <div class="container outcome-grid">
+                <article class="outcome">
+                    <h2>Lower labor cost</h2>
+                    <p>Routine calls, questions and requests are handled automatically, so your team spends its time on the work that needs people.</p>
+                </article>
+                <article class="outcome">
+                    <h2>Always available</h2>
+                    <p>Customers get an answer at any hour, with no hold queues and no missed calls after closing.</p>
+                </article>
+                <article class="outcome">
+                    <h2>Better service</h2>
+                    <p>Fast, consistent, accurate answers drawn from your own information, with a clear handoff to a person when it matters.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="services" class="services" aria-labelledby="services-heading">
+            <div class="container">
+                <h2 id="services-heading">Two ways we work with you</h2>
+                <p class="section-lead">Built first for businesses where a missed call is a lost job: plumbers, locksmiths, electricians, and other trades, plus property management, auto and restaurants. We manage the technology behind the scenes, so you never have to.</p>
+
+                <div class="service-grid">
+                    <article class="service-card">
+                        <p class="service-kicker">Turnkey</p>
+                        <h3>Voice agent integration</h3>
+                        <p>A voice agent that picks up your phones around the clock and handles the conversation the way your team would. We build it for your type of business, then tailor it with your hours, prices, service area and routing rules.</p>
+                        <ul>
+                            <li>Answers every call, and the questions callers ask, from your own information</li>
+                            <li>Books appointments into your calendar</li>                            <li>Forwards to a real person when a caller needs one</li>
+                            <li>Sends you a text or email summary of every call</li>
+                        </ul>
+                        <p class="price-line">Priced by monthly call volume. Nothing else changes the turnkey price.</p>
+                    </article>
+
+                    <article class="service-card">
+                        <p class="service-kicker">Custom</p>
+                        <h3>Custom integrations</h3>
+                        <p>The latest reliable technology, built into the infrastructure your business already runs on, across every way customers reach you.</p>
+                        <ul>
+                            <li>Phone, web, in-store kiosk, and agent-to-agent shopping in third-party apps such as ChatGPT</li>
+                            <li>Taking orders and checking inventory</li>
+                            <li>Complex scheduling and billing</li>
+                            <li>Front desk operations</li>
+                            <li>Custom integrations with your own systems</li>
+                        </ul>
+                        <p class="price-line">Scoped to your needs: a build-out fee, a monthly retainer for availability, and usage.</p>
+                    </article>
                 </div>
 
-                <div class="capabilities">
-                    <h3 class="capabilities-heading">What jomo does for you</h3>
-                    <ul class="capabilities-list">
-                        <li>Set up and monitor how people find your business on Google and Apple Maps</li>
-                        <li>Track reviews and customer feedback in one place</li>
-                        <li>Earn more reviews on Google and Apple Maps</li>
-                        <li>Automatically send personalized thank-you emails after purchase, with an optional return gift</li>
-                        <li>Automatically send occasional email reminders to past customers</li>
-                        <li>Gather email and SMS consent from active customers</li>
-                        <li>Intelligently message customers with instant offers to bring them back on specific days</li>
-                        <li>Automatically integrate with Square and Clover point of sale</li>
-                        <li>Drive more business, period.</li>
-                    </ul>
+                <div class="plans" id="plans">
+                    <h3>Turnkey monthly plans</h3>
+                    <p class="plans-intro">Each plan includes up to the calls and the minutes listed.</p>
+                    <table class="rates">
+                        <caption class="sr-only">Turnkey monthly plans by included calls and minutes</caption>
+                        <thead>
+                            <tr>
+                                <th scope="col">Plan</th>
+                                <th scope="col">Calls</th>
+                                <th scope="col">Minutes</th>
+                                <th scope="col">Price</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th scope="row">Bronze</th>
+                                <td><span class="rates-label">Calls</span> 75</td>
+                                <td><span class="rates-label">Minutes</span> 200</td>
+                                <td><span class="rates-label">Price</span> $99/mo</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Silver</th>
+                                <td><span class="rates-label">Calls</span> 150</td>
+                                <td><span class="rates-label">Minutes</span> 450</td>
+                                <td><span class="rates-label">Price</span> $149/mo</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Gold</th>
+                                <td><span class="rates-label">Calls</span> 300</td>
+                                <td><span class="rates-label">Minutes</span> 900</td>
+                                <td><span class="rates-label">Price</span> $249/mo</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <p class="plans-note">Volume above Gold is available. So is a custom integration, and high-availability management of integration services. Custom work is a build-out fee, a monthly retainer for availability, and usage.</p>
                 </div>
+            </div>
+        </section>
 
-                <div class="coming-soon">
-                    <span>Now Available</span>
-                    <p>jomo is here. Start boosting your business today.</p>
-                    <a href="https://thejomoapp.com" class="jomo-cta">Visit thejomoapp.com</a>
+        <section class="why" aria-labelledby="why-heading">
+            <div class="container">
+                <h2 id="why-heading">Why not just sign up for a do-it-yourself tool?</h2>
+                <p class="section-lead">Those tools answer the phone. We make the technology work inside your business, and we stay accountable for it.</p>
+                <div class="reason-grid">
+                    <article class="reason">
+                        <h3>We set it up for you</h3>
+                        <p>A short conversation about your business, then we build and test it. You never configure a dashboard.</p>
+                    </article>
+                    <article class="reason">
+                        <h3>It works inside your systems</h3>
+                        <p>Bookings land where your team already works, and returning callers are recognized, so the agent does more than take a message.</p>
+                    </article>
+                    <article class="reason">
+                        <h3>Someone is accountable</h3>
+                        <p>We monitor your calls, tune the agent, and keep it current when your facts change, like closing early or running out of something.</p>
+                    </article>
+                    <article class="reason">
+                        <h3>Built for outcomes</h3>
+                        <p>We manage the technology behind the scenes. What you get is calls answered and appointments booked.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="how" class="how" aria-labelledby="how-heading">
+            <div class="container">
+                <h2 id="how-heading">How we work</h2>
+                <ol class="steps">
+                    <li class="step">
+                        <span class="step-num">01</span>
+                        <h3>A short conversation</h3>
+                        <p>We ask a few questions about your business and how customers reach you.</p>
+                    </li>
+                    <li class="step">
+                        <span class="step-num">02</span>
+                        <h3>A clear quote</h3>
+                        <p>Turnkey pricing follows your monthly call volume. Custom integration solutions are scoped and quoted up front.</p>
+                    </li>
+                    <li class="step">
+                        <span class="step-num">03</span>
+                        <h3>Try it</h3>
+                        <p>Start with a paid first month. We quote the plan from your call volume before it goes live.</p>
+                    </li>
+                    <li class="step">
+                        <span class="step-num">04</span>
+                        <h3>We set it up</h3>
+                        <p>We build, test and launch it with you.</p>
+                    </li>
+                    <li class="step">
+                        <span class="step-num">05</span>
+                        <h3>We run it</h3>
+                        <p>We monitor, tune and report, and keep it current as your business changes.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <section id="trust" class="trust" aria-labelledby="trust-heading">
+            <div class="container trust-layout">
+                <div class="trust-intro">
+                    <h2 id="trust-heading">What you can count on</h2>
+                    <p>State-of-the-art technology, chosen for reliability and built by people with decades of systems experience.</p>
+                </div>
+                <div class="trust-grid">
+                    <article class="trust-card">
+                        <h3>You stay in the loop</h3>
+                        <p>Instant call summaries, dashboard views and reporting show you what is happening with your customers, as it happens.</p>
+                    </article>
+                    <article class="trust-card">
+                        <h3>Hand-tuned and tested</h3>
+                        <p>Every deployment is tuned by hand and tested before it takes a real call.</p>
+                    </article>
+                    <article class="trust-card">
+                        <h3>Built to fail safely</h3>
+                        <p>A call that can't be completed falls back to your regular phone line. If a caller is vague, the agent has a fallback. Transfers to a person or another line are always available.</p>
+                    </article>
+                    <article class="trust-card">
+                        <h3>Everything important is logged</h3>
+                        <p>Transcripts, call quality, results and summaries are recorded and put to use, so problems are caught early and the agent keeps getting better.</p>
+                    </article>
+                    <article class="trust-card">
+                        <h3>Always improving</h3>
+                        <p>The system is updated and improved regularly. Got a problem? We're on it. Need a new feature? We'll look right into it.</p>
+                    </article>
+                    <article class="trust-card">
+                        <h3>Technology people, so you don't have to be</h3>
+                        <p>Proven, current technology, run by people with decades of systems experience. Leave the technical side to us.</p>
+                    </article>
                 </div>
             </div>
         </section>
 
         <section id="about" class="about" aria-labelledby="about-heading">
-            <div class="container">
-                <div class="section-label">About</div>
-                <h2 id="about-heading">horoco LLC</h2>
-                <p><span class="brand">horoco</span> is a software publisher focused on creating practical, intelligent tools for small and local businesses. We believe that great software should be simple to use, genuinely helpful, and designed to grow with you.</p>
-                <p>Our team is dedicated to building products that solve real problems — starting with jomo, our flagship small business booster that helps you get discovered, get remembered, and get ahead.</p>
+            <div class="container about-layout">
+                <img class="founder-photo" src="rob.jpg" alt="Rob Green, founder of horoco" width="180" height="180">
+                <div class="about-copy">
+                    <h2 id="about-heading">Meet the founder</h2>
+                    <p>Rob Green is the founder of horoco. He has been building software since 1999, including at IBM and Coinbase, and he has been involved with several startups. That work has been about delivery and reliability, for other businesses and for the customer experience those businesses give their own customers. He designs every deployment, and he is the person you talk to in the demo.</p>
+                    <p>We take care of the technology. Tell us how the business works, and we assess what you need, set it up, run it, and keep it current. Learning the tools is our job.</p>
+                </div>
             </div>
         </section>
 
-        <section id="contact" class="contact" aria-labelledby="contact-heading">
-            <div class="container">
-                <div class="section-label">Get in Touch</div>
-                <h2 id="contact-heading">Contact Us</h2>
-                <p>Have questions about <span class="brand">horoco</span> or jomo? We'd love to hear from you.</p>
-                <a href="mailto:info@horoco.co" class="email-link" aria-label="Email horoco at info@horoco.co">info@horoco.co</a>
+        <section class="cta-band" aria-labelledby="cta-heading">
+            <div class="container cta-inner">
+                <div>
+                    <h2 id="cta-heading">Tell us about your business.</h2>
+                    <p>A short conversation, a live demo and a clear quote. No sign-up, no dashboard to configure.</p>
+                </div>
+                <a class="btn btn-ice" href="mailto:info@horoco.co?subject=Demo%20request">Book a demo</a>
             </div>
         </section>
     </main>
 
-    <footer>
+    <footer class="site-footer">
         <div class="container footer-inner">
-            <div class="footer-brand">
-                <img src="logo.png" alt="" class="footer-logo-img">
-                <span>horoco LLC</span>
-            </div>
+            <p class="footer-brand">horoco LLC, Oregon. &copy; 2026.</p>
             <nav class="footer-links" aria-label="Footer">
-                <a href="privacy.html">Privacy Policy</a>
-                <a href="terms.html">Terms of Service</a>
+                <a href="mailto:info@horoco.co">info@horoco.co</a>
                 <a href="support.html">Support</a>
-                <a href="mailto:info@horoco.co">Contact</a>
+                <a href="privacy.html">Privacy</a>
+                <a href="terms.html">Terms</a>
             </nav>
-            <div class="footer-copy">
-                &copy; 2026 horoco LLC. All rights reserved.
-            </div>
         </div>
     </footer>
 

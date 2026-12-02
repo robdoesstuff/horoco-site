@@ -1,0 +1,25 @@
+---
+description: Keep the site at WCAG 2.2 AA and self-host fonts. Never load fonts from Google.
+alwaysApply: true
+---
+
+# Accessibility and fonts
+
+Keep this site at WCAG 2.2 Level AA. Before shipping a UI change, check text contrast (4.5:1, 3:1 for large text), keyboard use, a visible focus style, accessible names, alt text, labels, heading order, and that page zoom is not blocked. Do not claim a certification that was not checked.
+
+Serve fonts from this repository with `@font-face`. Never load fonts from Google or any other third-party CDN, including `fonts.googleapis.com` and `fonts.gstatic.com`.
+
+```html
+<!-- no -->
+<link href="https://fonts.googleapis.com/css2?family=Inter&display=swap" rel="stylesheet">
+```
+
+```css
+/* yes */
+@font-face {
+  font-family: "Inter";
+  font-weight: 400;
+  font-display: swap;
+  src: url("fonts/inter-latin-400.woff2") format("woff2");
+}
+```

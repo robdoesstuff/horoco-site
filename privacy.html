@@ -39,7 +39,7 @@
                 <a href="/#how">How we work</a>
                 <a href="/#trust">Trust</a>
                 <a href="/#about">About</a>
-                <a class="btn btn-blue" href="mailto:info@horoco.co?subject=Demo%20request">Book a demo</a>
+                <a class="btn btn-blue" data-demo href="mailto:info@horoco.co?subject=Demo%20request">Book a demo</a>
             </nav>
         </div>
     </header>
@@ -108,7 +108,7 @@
 
             <h2>Contact Us</h2>
             <p>Questions about this policy go to:</p>
-            <p>HoRoCo LLC<br>Oregon<br><a href="mailto:info@horoco.co">info@horoco.co</a></p>
+            <p>HoRoCo LLC<br>Oregon<br><a href="tel:+15034472775">(503) 447-2775</a><br><a href="mailto:info@horoco.co">info@horoco.co</a></p>
         </div>
     </main>
 
@@ -116,6 +116,7 @@
         <div class="container footer-inner">
             <p class="footer-brand">horoco LLC, Oregon. &copy; 2026.</p>
             <nav class="footer-links" aria-label="Footer">
+                <a href="tel:+15034472775">(503) 447-2775</a>
                 <a href="mailto:info@horoco.co">info@horoco.co</a>
                 <a href="support.html">Support</a>
                 <a href="privacy.html" aria-current="page">Privacy</a>
@@ -123,6 +124,16 @@
             </nav>
         </div>
     </footer>
+
+    <dialog id="demo-dialog" class="demo-dialog" aria-labelledby="demo-dialog-heading">
+        <h2 id="demo-dialog-heading">Book a demo</h2>
+        <ul class="demo-options">
+            <li><a class="demo-option" href="tel:+15034472775">Call <span>(503) 447-2775</span></a></li>
+            <li><a class="demo-option" href="https://calendly.com/rob-horoco/quick-meet">Book online <span>Pick a time on Calendly</span></a></li>
+            <li><a class="demo-option" href="mailto:info@horoco.co?subject=Demo%20request">Send email <span>info@horoco.co</span></a></li>
+        </ul>
+        <button type="button" class="demo-close" data-demo-close>Close</button>
+    </dialog>
 
 </body>
 </html>

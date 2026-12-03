@@ -1,6 +1,6 @@
 # horoco.co
 
-Static website for **horoco LLC**, hosted on GitHub Pages at [www.horoco.co](https://www.horoco.co).
+Static website for **horoco, LLC**, hosted on GitHub Pages at [www.horoco.co](https://www.horoco.co).
 
 ## Structure
 

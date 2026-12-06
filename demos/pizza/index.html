@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fireside Pizza Co. (demo) - order pizza by voice</title>
+    <meta name="description" content="A demo pizzeria website by horoco. Order from the Fireside Pizza Co. menu by talking to a voice agent. Not a real business.">
+    <meta name="robots" content="noindex">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <a href="#main" class="skip-link">Skip to main content</a>
+
+    <header class="site-header">
+        <div class="demo-bar">
+            <div class="container demo-bar-inner">
+                <p><strong>Demo site.</strong> Fireside Pizza Co. is not a real restaurant. Orders placed here are never made or delivered.</p>
+                <a href="/">Built by horoco</a>
+            </div>
+        </div>
+        <div class="container nav-inner">
+            <a href="./" class="wordmark">Fireside <span>Pizza Co.</span></a>
+            <nav class="nav-links" aria-label="Primary">
+                <a href="#menu">Menu</a>
+                <a href="#ordering">Pickup &amp; delivery</a>
+                <a href="#visit">Hours</a>
+            </nav>
+            <button type="button" class="btn btn-brown nav-order" data-voice-chat-open>Order by voice</button>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="hero" aria-labelledby="hero-heading">
+            <div class="container hero-grid">
+                <div class="hero-copy">
+                    <p class="hero-place">Portland, Oregon. Open every day from 11am.</p>
+                    <h1 id="hero-heading">Pizza from the oven, ordered the way you'd say it.</h1>
+                    <p class="hero-lead">Tell our ordering assistant what you want, in your own words. It knows the whole menu, answers questions, reads your order and total back, and sends it to the kitchen when you say so.</p>
+                    <div class="hero-actions">
+                        <button type="button" class="btn btn-brown btn-large" data-voice-chat-open>Start a voice order</button>
+                        <a class="btn btn-outline btn-large" href="#menu">See the menu</a>
+                    </div>
+                    <p class="mic-note">Uses your microphone. Conversations may be recorded. See the <a href="/privacy.html">privacy policy</a>.</p>
+                </div>
+
+                <aside class="ticket" aria-labelledby="ticket-heading">
+                    <h2 id="ticket-heading">Things you can say</h2>
+                    <ul class="ticket-lines">
+                        <li>"A large pepperoni on thin crust, with extra cheese."</li>
+                        <li>"What comes on the Supreme?"</li>
+                        <li>"Make the second one a medium, and add jalape&ntilde;os."</li>
+                        <li>"Sixteen wings, hot buffalo, and a two-liter Sprite."</li>
+                        <li>"That's everything. Delivery, please."</li>
+                    </ul>
+                    <p class="ticket-foot">Payment is at pickup or to the driver. The assistant never asks for a card number.</p>
+                </aside>
+            </div>
+        </section>
+
+        <section id="menu" class="menu" aria-labelledby="menu-heading">
+            <div class="container">
+                <div class="menu-head">
+                    <h2 id="menu-heading">Menu</h2>
+                    <nav class="menu-jump" aria-label="Menu sections">
+                        <a href="#pizzas">Pizzas</a>
+                        <a href="#your-way">Crust, sauce &amp; toppings</a>
+                        <a href="#sides">Sides</a>
+                        <a href="#desserts">Desserts</a>
+                        <a href="#drinks">Drinks</a>
+                    </nav>
+                </div>
+
+                <div id="pizzas" class="menu-block">
+                    <h3>Pizzas</h3>
+                    <table class="pizza-table">
+                        <caption class="sr-only">Pizza prices by size, with the toppings each pizza includes</caption>
+                        <thead>
+                            <tr>
+                                <th scope="col">Pizza</th>
+                                <th scope="col">Small <span>10"</span></th>
+                                <th scope="col">Medium <span>12"</span></th>
+                                <th scope="col">Large <span>14"</span></th>
+                                <th scope="col">X-Large <span>16"</span></th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th scope="row">Cheese <em>build your own</em><span class="includes">Mozzarella and marinara</span></th>
+                                <td><span class="size-label">Small 10"</span> $10.99</td>
+                                <td><span class="size-label">Medium 12"</span> $12.99</td>
+                                <td><span class="size-label">Large 14"</span> $15.99</td>
+                                <td><span class="size-label">X-Large 16"</span> $18.99</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Pepperoni<span class="includes">Pepperoni</span></th>
+                                <td><span class="size-label">Small 10"</span> $12.49</td>
+                                <td><span class="size-label">Medium 12"</span> $14.99</td>
+                                <td><span class="size-label">Large 14"</span> $17.99</td>
+                                <td><span class="size-label">X-Large 16"</span> $20.99</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Margherita<span class="includes">Fresh mozzarella, tomatoes, fresh basil</span></th>
+                                <td><span class="size-label">Small 10"</span> $12.99</td>
+                                <td><span class="size-label">Medium 12"</span> $15.49</td>
+                                <td><span class="size-label">Large 14"</span> $18.49</td>
+                                <td><span class="size-label">X-Large 16"</span> $21.49</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Hawaiian<span class="includes">Ham, pineapple</span></th>
+                                <td><span class="size-label">Small 10"</span> $13.49</td>
+                                <td><span class="size-label">Medium 12"</span> $15.99</td>
+                                <td><span class="size-label">Large 14"</span> $18.99</td>
+                                <td><span class="size-label">X-Large 16"</span> $21.99</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Garden Veggie<span class="includes">Mushrooms, green peppers, onions, black olives, tomatoes, spinach</span></th>
+                                <td><span class="size-label">Small 10"</span> $13.99</td>
+                                <td><span class="size-label">Medium 12"</span> $16.49</td>
+                                <td><span class="size-label">Large 14"</span> $19.49</td>
+                                <td><span class="size-label">X-Large 16"</span> $22.49</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">BBQ Chicken<span class="includes">Grilled chicken, red onions, bacon, on BBQ sauce</span></th>
+                                <td><span class="size-label">Small 10"</span> $13.99</td>
+                                <td><span class="size-label">Medium 12"</span> $16.99</td>
+                                <td><span class="size-label">Large 14"</span> $19.99</td>
+                                <td><span class="size-label">X-Large 16"</span> $22.99</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Buffalo Chicken<span class="includes">Grilled chicken, red onions, banana peppers, on buffalo sauce</span></th>
+                                <td><span class="size-label">Small 10"</span> $13.99</td>
+                                <td><span class="size-label">Medium 12"</span> $16.99</td>
+                                <td><span class="size-label">Large 14"</span> $19.99</td>
+                                <td><span class="size-label">X-Large 16"</span> $22.99</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Supreme<span class="includes">Pepperoni, Italian sausage, green peppers, onions, mushrooms, black olives</span></th>
+                                <td><span class="size-label">Small 10"</span> $14.99</td>
+                                <td><span class="size-label">Medium 12"</span> $17.99</td>
+                                <td><span class="size-label">Large 14"</span> $20.99</td>
+                                <td><span class="size-label">X-Large 16"</span> $23.99</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Meat Lovers<span class="includes">Pepperoni, Italian sausage, bacon, ham, ground beef</span></th>
+                                <td><span class="size-label">Small 10"</span> $14.99</td>
+                                <td><span class="size-label">Medium 12"</span> $17.99</td>
+                                <td><span class="size-label">Large 14"</span> $20.99</td>
+                                <td><span class="size-label">X-Large 16"</span> $23.99</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div id="your-way" class="menu-block">
+                    <h3>Crust, sauce &amp; toppings</h3>
+                    <div class="options-grid">
+                        <section class="option-list" aria-labelledby="crusts-heading">
+                            <h4 id="crusts-heading">Crusts</h4>
+                            <ul class="leaders">
+                                <li><span>Hand tossed</span><span>included</span></li>
+                                <li><span>Thin crust</span><span>included</span></li>
+                                <li><span>Deep dish <small>medium and large only</small></span><span>+$2.00</span></li>
+                                <li><span>Stuffed crust <small>large and x-large only</small></span><span>+$2.50</span></li>
+                                <li><span>Gluten-free crust <small>small only</small></span><span>+$3.00</span></li>
+                            </ul>
+                        </section>
+                        <section class="option-list" aria-labelledby="sauces-heading">
+                            <h4 id="sauces-heading">Sauces</h4>
+                            <ul class="leaders">
+                                <li><span>Marinara</span><span>included</span></li>
+                                <li><span>Garlic parmesan white sauce</span><span>included</span></li>
+                                <li><span>BBQ</span><span>included</span></li>
+                                <li><span>Buffalo</span><span>included</span></li>
+                                <li><span>Basil pesto</span><span>+$1.00</span></li>
+                                <li><span>No sauce</span></li>
+                            </ul>
+                            <p class="note">Marinara is the default, except on the BBQ and Buffalo Chicken pizzas.</p>
+                        </section>
+                        <section class="option-list" aria-labelledby="cheese-heading">
+                            <h4 id="cheese-heading">Cheese</h4>
+                            <ul class="leaders">
+                                <li><span>Regular mozzarella</span><span>default</span></li>
+                                <li><span>Light cheese</span></li>
+                                <li><span>No cheese</span></li>
+                                <li><span>Vegan cheese</span><span>+$2.00</span></li>
+                                <li><span>Extra cheese</span><span>see below</span></li>
+                            </ul>
+                            <p class="note">Extra cheese is $1.50 small, $1.75 medium, $2.25 large, $2.50 x-large.</p>
+                        </section>
+                    </div>
+
+                    <div class="toppings">
+                        <div class="toppings-copy">
+                            <h4>Extra toppings</h4>
+                            <p>Up to 10 toppings per pizza. The toppings listed for a specialty pizza are included in its price. Extra toppings cost extra, and leaving off an included topping doesn't lower the price.</p>
+                            <p><strong>Premium:</strong> pepperoni, Italian sausage, bacon, ham, ground beef, grilled chicken, anchovies, fresh mozzarella, feta.</p>
+                            <p><strong>Veggie:</strong> mushrooms, green peppers, onions, red onions, black olives, tomatoes, spinach, jalape&ntilde;os, banana peppers, pineapple, fresh basil, roasted garlic.</p>
+                        </div>
+                        <table class="topping-table">
+                            <caption class="sr-only">Price per extra topping, by pizza size</caption>
+                            <thead>
+                                <tr>
+                                    <th scope="col"><span class="sr-only">Topping type</span></th>
+                                    <th scope="col">Small</th>
+                                    <th scope="col">Medium</th>
+                                    <th scope="col">Large</th>
+                                    <th scope="col">X-Large</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <th scope="row">Premium</th>
+                                    <td>$1.75</td>
+                                    <td>$2.25</td>
+                                    <td>$2.75</td>
+                                    <td>$3.25</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">Veggie</th>
+                                    <td>$1.50</td>
+                                    <td>$1.75</td>
+                                    <td>$2.25</td>
+                                    <td>$2.50</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="menu-trio">
+                    <div id="sides" class="menu-block">
+                        <h3>Sides</h3>
+                        <ul class="leaders">
+                            <li><span>Chicken Wings, 8 piece</span><span>$10.99</span></li>
+                            <li><span>Chicken Wings, 16 piece</span><span>$19.99</span></li>
+                            <li><span>Garlic Knots, 6 piece</span><span>$5.99</span></li>
+                            <li><span>Garlic Knots, 12 piece</span><span>$9.99</span></li>
+                            <li><span>Cheesy Breadsticks <small>8 sticks with marinara</small></span><span>$7.49</span></li>
+                            <li><span>Caesar Salad</span><span>$7.99</span></li>
+                            <li><span>Garden Salad <small>ranch or Italian</small></span><span>$6.99</span></li>
+                        </ul>
+                        <p class="note">Wings are bone-in: mild buffalo, hot buffalo, BBQ, garlic parmesan, lemon pepper, or plain. Garlic knots are brushed with garlic butter and parmesan, with marinara for dipping.</p>
+                    </div>
+
+                    <div id="desserts" class="menu-block">
+                        <h3>Desserts</h3>
+                        <ul class="leaders">
+                            <li><span>Cinnamon Sticks <small>with vanilla icing</small></span><span>$6.49</span></li>
+                            <li><span>Giant Chocolate Chip Cookie <small>8 slices</small></span><span>$7.99</span></li>
+                            <li><span>Fudge Brownie</span><span>$3.99</span></li>
+                        </ul>
+                    </div>
+
+                    <div id="drinks" class="menu-block">
+                        <h3>Drinks</h3>
+                        <table class="drink-table">
+                            <caption class="sr-only">Drink prices by bottle size</caption>
+                            <thead>
+                                <tr>
+                                    <th scope="col"><span class="sr-only">Drink</span></th>
+                                    <th scope="col">20 oz</th>
+                                    <th scope="col">2-liter</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr><th scope="row">Coca-Cola</th><td>$2.79</td><td>$3.99</td></tr>
+                                <tr><th scope="row">Diet Coke</th><td>$2.79</td><td>$3.99</td></tr>
+                                <tr><th scope="row">Sprite</th><td>$2.79</td><td>$3.99</td></tr>
+                                <tr><th scope="row">Root Beer</th><td>$2.79</td><td>$3.99</td></tr>
+                                <tr><th scope="row">Bottled Water</th><td>$1.99</td><td><span class="sr-only">Not available</span><span aria-hidden="true">&ndash;</span></td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="ordering" class="ordering" aria-labelledby="ordering-heading">
+            <div class="container ordering-grid">
+                <div class="ordering-intro">
+                    <h2 id="ordering-heading">Pickup &amp; delivery</h2>
+                    <p>Order by voice right here on the page. When you're finished, the assistant reads back every item and your total, and only places the order after you say yes.</p>
+                    <button type="button" class="btn btn-ivory btn-large" data-voice-chat-open>Start a voice order</button>
+                </div>
+                <dl class="ordering-facts">
+                    <div>
+                        <dt>Pickup</dt>
+                        <dd>Usually ready in 15 to 20 minutes.</dd>
+                    </div>
+                    <div>
+                        <dt>Delivery</dt>
+                        <dd>Within about 5 miles, usually 35 to 45 minutes. $3.99 fee, $15 minimum before tax.</dd>
+                    </div>
+                    <div>
+                        <dt>Payment</dt>
+                        <dd>At pickup or to the driver, by card or cash. Orders are never paid for over the phone.</dd>
+                    </div>
+                    <div>
+                        <dt>Tax</dt>
+                        <dd>8.25%.</dd>
+                    </div>
+                </dl>
+            </div>
+        </section>
+
+        <section id="visit" class="visit" aria-labelledby="visit-heading">
+            <div class="container visit-grid">
+                <div>
+                    <h2 id="visit-heading">Hours &amp; location</h2>
+                    <address>
+                        Fireside Pizza Co.<br>
+                        123 Fake St<br>
+                        Portland, OR 97202
+                    </address>
+                    <p class="note">This is a made-up address for the demo.</p>
+                </div>
+                <table class="hours">
+                    <caption class="sr-only">Opening hours</caption>
+                    <tbody>
+                        <tr><th scope="row">Sunday to Thursday</th><td>11am to 10pm</td></tr>
+                        <tr><th scope="row">Friday and Saturday</th><td>11am to 11pm</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>Fireside Pizza Co. is a fictional business, made to demonstrate a voice ordering agent. No food is prepared, and no one will contact you about an order placed here.</p>
+            <nav class="footer-links" aria-label="Footer">
+                <a href="/">Voice agents by horoco</a>
+                <a href="/privacy.html">Privacy</a>
+                <a href="/terms.html">Terms</a>
+            </nav>
+        </div>
+    </footer>
+
+    <script src="https://api.horoco.co/static/calls/voice-widget.js"
+            data-site-key="site_REPLACE_WITH_PIZZA_DEMO_KEY"
+            data-label="Order by voice"
+            defer></script>
+
+    <script data-goatcounter="https://horocorob.goatcounter.com/count"
+            async src="//gc.zgo.at/count.js"></script>
+
+</body>
+</html>

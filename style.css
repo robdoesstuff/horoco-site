@@ -404,6 +404,26 @@ p {
   font-size: 1.125rem;
 }
 
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.btn-outline {
+  border: 2px solid var(--hero-ice);
+  color: var(--white);
+  background: transparent;
+}
+
+.btn-outline:hover {
+  background: rgba(191, 227, 247, 0.14);
+}
+
+.btn-outline:active {
+  background: rgba(191, 227, 247, 0.24);
+}
+
 /* ---- OUTCOMES ---- */
 
 .outcomes {
